@@ -1,0 +1,46 @@
+{
+  "name": "claude-toolbelt",
+  "version": "1.0.0",
+  "owner": {
+    "name": "Kevin Hill",
+    "email": "kevin.hill@example.com",
+    "url": "https://github.com/kivo360"
+  },
+  "description": "A personal collection of professional Claude Code plugins for database development, automation, and productivity tools",
+  "keywords": ["database", "sqlalchemy", "asyncpg", "fastapi", "supabase", "conversion", "productivity"],
+  "license": "MIT",
+  "repository": "https://github.com/kivo360/claude-toolbelt",
+  "plugins": [
+    {
+      "name": "asyncpg-to-sqlalchemy-converter",
+      "version": "1.0.0",
+      "source": "./asyncpg-to-sqlalchemy-converter",
+      "description": "Convert asyncpg code in FastAPI projects to SQLAlchemy 2.0+ with async support, optimized for Supabase integration",
+      "author": "Kevin Hill",
+      "license": "MIT",
+      "keywords": ["asyncpg", "sqlalchemy", "fastapi", "database", "migration", "supabase", "conversion"],
+      "capabilities": ["skills", "commands", "agents", "hooks"],
+      "category": "database",
+      "dependencies": [],
+      "repository": "https://github.com/kivo360/claude-toolbelt/tree/main/plugins/asyncpg-to-sqlalchemy-converter",
+      "homepage": "https://github.com/kivo360/claude-toolbelt#asyncpg-to-sqlalchemy-converter",
+      "docs": "https://github.com/kivo360/claude-toolbelt/blob/main/plugins/asyncpg-to-sqlalchemy-converter/README.md"
+    }
+  ],
+  "categories": {
+    "database": "Database and ORM tools",
+    "productivity": "Productivity and automation",
+    "development": "Development workflow tools"
+  },
+  "installation": {
+    "commands": [
+      "/plugin marketplace add kivo360/claude-toolbelt",
+      "/plugin install asyncpg-to-sqlalchemy-converter"
+    ],
+    "requirements": [
+      "Claude Code 2.0.13+",
+      "Python 3.8+",
+      "SQLAlchemy 2.0+"
+    ]
+  }
+}
